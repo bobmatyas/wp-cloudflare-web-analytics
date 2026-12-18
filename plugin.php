@@ -7,10 +7,9 @@
  * @wordpress-plugin
  * Plugin Name:       Helper for Cloudflare Web Analytics
  * Description:       Adds Cloudflare Web Analytics JavaScript to WordPress.
- * Version:           1.0.5
+ * Version:           1.0.6
  * Requires at least: 7.0
  * Requires PHP:      8.2
- * Tested up to:      7.1
  * Author:            Bob Matyas
  * Author URI:        https://www.bobmatyas.com
  * License:           GPL-2.0-or-later

@@ -4,8 +4,8 @@ Author:            Bob Matyas
 Author URI:		   https://www.bobmatyas.com
 Tags:              analytics, cloudflare, privacy, statistics, stats
 Requires at Least: 7.0
-Tested up to:      7.1
-Stable tag:        1.0.5
+Tested up to:      7.2
+Stable tag:        1.0.6
 Requires PHP:      8.2
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -29,6 +29,10 @@ Learn more on [their marketing page](https://www.cloudflare.com/web-analytics/) 
 1. Navigate to "Settings > Helper for Cloudflare Web Analytics" and add your site's token.
 
 == Changelog ==
+
+= 1.0.6 =
+* Tested up to WordPress 7.2.
+* Remove "Tested up to" from the plugin header; it is now declared only in readme.txt.
 
 = 1.0.4 =
 * Tested up to WordPress 7.1.
